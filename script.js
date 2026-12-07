@@ -81,55 +81,76 @@ movieHub.addEventListener("click", (e) => {
 
 })
 
-let data = [
+let data =[
     {
-        "Title": "Tell Me What You Want",
+        "Title": "The Raid: Redemption",
+        "Year": "2012",
+        "imdbID": "tt1899353",
+        "Type": "movie",
+        "Poster": "https://m.media-amazon.com/images/M/MV5BOGUxM2Q0MzItZDRmYy00ZWY1LWFiNzctNmY3Njg2ODJjZWNmXkEyXkFqcGc@._V1_QL75_UY562_CR1,0,380,562_.jpg"
+    },
+    {
+        "Title": "The Raid 2",
+        "Year": "2014",
+        "imdbID": "tt2265171",
+        "Type": "movie",
+        "Poster": "https://m.media-amazon.com/images/M/MV5BMDMyNTMzZmYtNDIxYi00YTNkLWE2ZTMtM2M4ZGQwYTFjZTEyXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg"
+    },
+    {
+        "Title": "Raid 2",
         "Year": "2025",
-        "imdbID": "tt31723358",
+        "imdbID": "tt28089700",
         "Type": "movie",
-        "Poster": "https://m.media-amazon.com/images/M/MV5BNWE0OTZkMjItNTU5MS00ZGRjLThkOTEtMjdjZGJjZjUxOTVkXkEyXkFqcGc@._V1_QL75_UY562_CR21,0,380,562_.jpg"
+        "Poster": "https://m.media-amazon.com/images/M/MV5BOTI4YWMzOGYtODkzYS00NTEyLWFmMzYtMzJkOGZmOWZlNThhXkEyXkFqcGc@._V1_QL75_UY562_CR5,0,380,562_.jpg"
     },
     {
-        "Title": "Just Tell Me What You Want",
-        "Year": "1980",
-        "imdbID": "tt0080975",
+        "Title": "The Great Raid",
+        "Year": "2005",
+        "imdbID": "tt0326905",
         "Type": "movie",
-        "Poster": "https://m.media-amazon.com/images/M/MV5BMjcxNzk0Y2UtOTk0Ny00NTE1LTk0NDAtMDg4MTI4ZDI4NTQwXkEyXkFqcGc@._V1_SX300.jpg"
+        "Poster": "https://m.media-amazon.com/images/M/MV5BMjExMTEzODI3Nl5BMl5BanBnXkFtZTcwNjA1NzAzMQ@@._V1_QL75_UX380_CR0,0,380,562_.jpg"
     },
     {
-        "Title": "Tell Me What You Want, Really",
-        "Year": "2023",
-        "imdbID": "tt23777188",
+        "Title": "Raid",
+        "Year": "2018",
+        "imdbID": "tt7363076",
         "Type": "movie",
-        "Poster": "https://m.media-amazon.com/images/M/MV5BMjIyZmFmN2ItMjVjNy00MDJjLThkNDYtMzQxY2FlMzE4ZDQ3XkEyXkFqcGdeQXVyMjMyNjExODg@._V1_SX300.jpg"
+        "Poster": "https://m.media-amazon.com/images/M/MV5BZDcwMWZiYjgtYWE5Zi00NDk0LTkyMDctYzgzMzA4YTZlZjBlXkEyXkFqcGc@._V1_QL75_UY562_CR5,0,380,562_.jpg"
     },
     {
-        "Title": "Tell Me What You Want",
-        "Year": "2026–",
-        "imdbID": "tt39375744",
-        "Type": "series",
-        "Poster": "https://m.media-amazon.com/images/M/MV5BNTU2MTllZmItOTVlZC00NDc0LWE3MjItNTBkNDdmMTEyN2JhXkEyXkFqcGc@._V1_SX300.jpg"
+        "Title": "Ulzana's Raid",
+        "Year": "1972",
+        "imdbID": "tt0069436",
+        "Type": "movie",
+        "Poster": "https://m.media-amazon.com/images/M/MV5BMmZiNDM0OTYtODU1OS00MjRmLWI3NWYtOGRiMTc4YWEyZmY0XkEyXkFqcGc@._V1_SX300.jpg"
     },
     {
-        "Title": "Tevin Campbell: Tell Me What You Want Me to Do, Version 2",
-        "Year": "1992",
-        "imdbID": "tt8694046",
+        "Title": "R.A.I.D. Special Unit",
+        "Year": "2020",
+        "imdbID": "tt5736696",
         "Type": "movie",
-        "Poster": "https://m.media-amazon.com/images/M/MV5BZTRiYzRhNGQtZTRlOC00Y2JhLWJkOGYtNDc1ZDU1ZmMxMzczXkEyXkFqcGdeQXVyOTc5MDI5NjE@._V1_SX300.jpg"
+        "Poster": "https://m.media-amazon.com/images/M/MV5BMGI5ZDJhN2YtM2ZiYy00MDQ1LWFiY2UtMmJkZjQ0YzdkMzZhXkEyXkFqcGc@._V1_QL75_UY562_CR17,0,380,562_.jpg"
     },
     {
-        "Title": "Tell Me What You Want",
-        "Year": "2024",
-        "imdbID": "tt33040390",
+        "Title": "Raid on Entebbe",
+        "Year": "1976",
+        "imdbID": "tt0076594",
         "Type": "movie",
-        "Poster": "https://m.media-amazon.com/images/M/MV5BYTlhNzkwODctNzcwZi00ZGQwLTlkOGMtMGUwYTMxMDg2MmY3XkEyXkFqcGc@._V1_SX300.jpg"
+        "Poster": "https://m.media-amazon.com/images/M/MV5BYjA3NWIxMWItZTQxNS00ZGU1LTk4ODgtYjgyMDg1YzhhMjA3XkEyXkFqcGc@._V1_SX300.jpg"
     },
     {
-        "Title": "Tell Me What You Want",
-        "Year": "2024",
-        "imdbID": "tt39094444",
+        "Title": "Raid on Rommel",
+        "Year": "1971",
+        "imdbID": "tt0067650",
         "Type": "movie",
-        "Poster": "https://m.media-amazon.com/images/M/MV5BNGI4MDJhYjgtYTBjYi00Yzg4LTg2YTQtN2I0ZTA5MjhiOWJlXkEyXkFqcGc@._V1_SX300.jpg"
+        "Poster": "https://m.media-amazon.com/images/M/MV5BZjQxOTM3NDItODlhYS00YjA0LWFlODAtODVlNDk5NTBkNDU1XkEyXkFqcGc@._V1_SX300.jpg"
+    },
+    {
+        "Title": "The Great Northfield Minnesota Raid",
+        "Year": "1972",
+        "imdbID": "tt0068661",
+        "Type": "movie",
+        "Poster": "https://m.media-amazon.com/images/M/MV5BNDBlOTZhMzItOTYyNi00M2QzLWFmMzQtYzFiODExOGUzZTdmXkEyXkFqcGc@._V1_SX300.jpg"
     }
 ]
 displayMovies(data) // for rendering some  movies on page load 
